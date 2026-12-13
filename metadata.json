@@ -1,0 +1,6 @@
+{
+  "name": "DU Connect",
+  "description": "Private, verified social and academic network for Delhi University communities, starting with College of Vocational Studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
